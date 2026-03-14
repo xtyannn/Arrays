@@ -8,7 +8,7 @@ namespace Arrays
         public Form3()
         {
             InitializeComponent();
-            // Manually linking the event to ensure it works
+
             this.textBox1.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
         }
 
@@ -19,7 +19,7 @@ namespace Arrays
 
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
-            // Check if the message contains "hello" (case-insensitive)
+            // Checker contains "hello"
             if (textBox1.Text.ToLower().Contains("hello"))
             {
                 label3.Text = "The message contains 'hello'.";
