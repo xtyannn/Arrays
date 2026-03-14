@@ -161,9 +161,9 @@
             this.outputText.Location = new System.Drawing.Point(432, 158);
             this.outputText.Name = "outputText";
             this.outputText.Padding = new System.Windows.Forms.Padding(5);
-            this.outputText.Size = new System.Drawing.Size(96, 33);
+            this.outputText.Size = new System.Drawing.Size(159, 33);
             this.outputText.TabIndex = 5;
-            this.outputText.Text = "TESTING";
+            this.outputText.Text = "Type list of name...";
             // 
             // button2
             // 
@@ -193,6 +193,7 @@
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.ResumeLayout(false);
