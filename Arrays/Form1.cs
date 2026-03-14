@@ -21,34 +21,56 @@ namespace Arrays
 
         private void button1_Click(object sender, EventArgs e)
         {
-            string[] classmates = new string[6];
-            classmates[0] = textBox1.Text;
-            classmates[1] = textBox2.Text;
-            classmates[2] = textBox3.Text;
-            classmates[3] = textBox4.Text;
-            classmates[4] = textBox5.Text;
-            classmates[5] = textBox6.Text;
+            Form2 form2 = new Form2();
+            this.Hide();
+            form2.ShowDialog();
+            this.Close();
+        }
 
-            panel2.Controls.Clear();
-            int yOffset = 10;
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
 
-            foreach (string name in classmates)
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox3_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox4_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox5_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            string[] names = new string[6];
+
+            names[0] = textBox1.Text.Trim();
+            names[1] = textBox2.Text.Trim();
+            names[2] = textBox3.Text.Trim();
+            names[3] = textBox4.Text.Trim();
+            names[4] = textBox5.Text.Trim();
+            names[5] = textBox6.Text.Trim();
+
+            StringBuilder sb = new StringBuilder();
+            
+            foreach (string name in names)
             {
-                if (!string.IsNullOrWhiteSpace(name))
-                {
-                    Label nameLabel = new Label();
-                    nameLabel.Text = "• " + name;
-                    nameLabel.ForeColor = Color.White;
-                    nameLabel.AutoSize = true;
-                    nameLabel.Location = new Point(10, yOffset);
-                    panel2.Controls.Add(nameLabel);
-                    yOffset += 22;
-                }
+                sb.Append(name + "\n");
             }
 
-            Form2 nextForm = new Form2();
-            nextForm.Show();
-            this.Hide(); // Hides Form1 while Form2 opens
+            outputText.Text = sb.ToString();
         }
     }
 }
